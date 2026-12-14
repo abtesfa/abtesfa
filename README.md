@@ -113,20 +113,30 @@ I enjoy turning ideas into practical applications, learning new technologies, an
 </div>
 
 
-## Certifications
 
-| Certification | Issuing Company |
+
+## 🏅 Certifications & Professional Development
+
+### <span style="color:#FF8883">🎓 Professional Certifications</span>
+
+| Certification | Issuing Organization |
 |---|---|
-| Fundamentals of Programming Languages | Udacity |
-| Critical Thinking in the AI Era | HP LIFE |
-| Generative AI | HP LIFE |
-| Fundamentals of AI | HP LIFE |
-| Digital Marketing Strategy | Simplilearn SkillUp |
-| Udara Project | Udara |
-| Business, Life, and Computer Skills | Digital Opportunity Trust (DOT) |
-| First Term System Training | River Functional Team |
-| Yellow Page Training | Breakthrough Trading |
-| Ministry of Revenue Competition | Ministry of Revenue |
+| 🧠 Fundamentals of Programming Languages | **Udacity** |
+| 🤖 Generative AI | **Google** |
+| 💡 Fundamentals of Artificial Intelligence | **Udacity** |
+| 🌐 Critical Thinking in the AI Era | **HP LIFE** |
+| 📈 Digital Marketing Strategy | **Simplilearn SkillUp** |
+
+### <span style="color:#1A4350">📚 Additional Training & Recognition</span>
+
+| Program / Achievement | Organization |
+|---|---|
+| 🚀 Udara Project | **Udara** |
+| 💼 Business, Life, and Computer Skills | **Digital Opportunity Trust (DOT)** |
+| 💻 First Term System Training | **River Functional Team** |
+| 🌟 Yellow Page Training | **Breakthrough Trading** |
+| 🏆 Ministry of Revenue Competition | **Ministry of Revenue** |
+
 
 
 ---
