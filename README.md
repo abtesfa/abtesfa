@@ -104,7 +104,8 @@ A project designed to support event organization and management.
 
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=abtesfa&show_icons=true&hide_border=true&bg_color=F8F6F2&title_color=1A4350&icon_color=FF8883&text_color=333333&rank_icon=github" alt="GitHub statistics"/>
 
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=abtesfa&hide_border=true&background=F8F6F2&ring=FF8883&fire=FF8883&currStreakLabel=1A4350&sideLabels=1A4350&dates=666666" alt="GitHub streak"/>
+
+<img height="165" src="https://streak-stats.demolab.com/?user=abtesfa&hide_border=true&background=F8F6F2&ring=FF8883&fire=FF8883&currStreakLabel=1A4350&sideLabels=1A4350&dates=666666" alt="GitHub streak"/>
 
 </div>
 
