@@ -46,17 +46,69 @@ I enjoy turning ideas into practical applications, learning new technologies, an
 
 ---
 
+
 ## Technology Stack
 
 <div align="center">
 
-  <h3>Programming Languages & Development</h3>
+### 1. Programming Languages
 
-  <img src="https://skillicons.dev/icons?i=java,python,js,html,css,dart&theme=light" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,cpp,dart,html,css&theme=light" alt="Programming Languages"/>
 
-  <h3>Frameworks, Databases & Tools</h3>
+### 2. Frontend Development
 
-  <img src="https://skillicons.dev/icons?i=flutter,spring,nodejs,mysql,postgres,git,github,vscode&theme=light" alt="Frameworks and tools"/>
+<img src="https://skillicons.dev/icons?i=flutter,tailwind,bootstrap,html,css,js,ts&theme=light" alt="Frontend Technologies"/>
+
+### 3. Backend Development
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs&theme=light" alt="Backend Technologies"/>
+
+<img src="https://img.shields.io/badge/REST_APIs-1A4350?style=for-the-badge" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/JSON-FF8883?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
+<img src="https://img.shields.io/badge/Maven-9DBEB7?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
+<img src="https://img.shields.io/badge/Gradle-FFC2B2?style=for-the-badge&logo=gradle&logoColor=black" alt="Gradle"/>
+
+### 4. Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&theme=light" alt="Databases"/>
+
+### 5. API Development, Testing & Security
+
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger"/>
+<img src="https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="OpenAPI"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+<img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP"/>
+
+### 6. Software Architecture & Design Patterns
+
+<img src="https://img.shields.io/badge/MVVM-1A4350?style=for-the-badge" alt="MVVM"/>
+<img src="https://img.shields.io/badge/MVC-FF8883?style=for-the-badge" alt="MVC"/>
+<img src="https://img.shields.io/badge/Clean_Architecture-9DBEB7?style=for-the-badge" alt="Clean Architecture"/>
+<img src="https://img.shields.io/badge/Layered_Architecture-FFC2B2?style=for-the-badge" alt="Layered Architecture"/>
+<img src="https://img.shields.io/badge/Client--Server-1A4350?style=for-the-badge" alt="Client Server Architecture"/>
+<img src="https://img.shields.io/badge/Microservices-FF8883?style=for-the-badge" alt="Microservices"/>
+<img src="https://img.shields.io/badge/Monolithic_Architecture-9DBEB7?style=for-the-badge" alt="Monolithic Architecture"/>
+<img src="https://img.shields.io/badge/Hybrid_Architecture-FFC2B2?style=for-the-badge" alt="Hybrid Architecture"/>
+<img src="https://img.shields.io/badge/Hexagonal_Architecture-1A4350?style=for-the-badge" alt="Hexagonal Architecture"/>
+<img src="https://img.shields.io/badge/Event--Driven_Architecture-FF8883?style=for-the-badge" alt="Event Driven Architecture"/>
+<img src="https://img.shields.io/badge/Repository_Pattern-9DBEB7?style=for-the-badge" alt="Repository Pattern"/>
+<img src="https://img.shields.io/badge/Dependency_Injection-FFC2B2?style=for-the-badge" alt="Dependency Injection"/>
+
+### 7. Development Tools & IDEs
+
+<img src="https://skillicons.dev/icons?i=vscode,idea,eclipse,androidstudio,git,github,docker,figma,linux&theme=light" alt="Development Tools"/>
+
+<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"/>
+<img src="https://img.shields.io/badge/Terminal-1A4350?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Terminal"/>
+
+### 8. Networking & Network Engineering
+
+<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-1A4350?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer"/>
+<img src="https://img.shields.io/badge/TCP%2FIP-FF8883?style=for-the-badge" alt="TCP/IP"/>
+<img src="https://img.shields.io/badge/DNS-9DBEB7?style=for-the-badge" alt="DNS"/>
+<img src="https://img.shields.io/badge/DHCP-FFC2B2?style=for-the-badge" alt="DHCP"/>
+<img src="https://img.shields.io/badge/OSPF-1A4350?style=for-the-badge" alt="OSPF"/>
+<img src="https://img.shields.io/badge/Multicast_Routing-FF8883?style=for-the-badge" alt="Multicast Routing"/>
 
 </div>
 
