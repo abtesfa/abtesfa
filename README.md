@@ -112,37 +112,22 @@ I enjoy turning ideas into practical applications, learning new technologies, an
 
 </div>
 
-## Certifications & Professional Achievements
 
-<div align="center">
+## Certifications
 
-### AI, Programming & Technology
+| Certification | Issuing Company |
+|---|---|
+| Fundamentals of Programming Languages | Udacity |
+| Critical Thinking in the AI Era | HP LIFE |
+| Generative AI | HP LIFE |
+| Fundamentals of AI | HP LIFE |
+| Digital Marketing Strategy | Simplilearn SkillUp |
+| Udara Project | Udara |
+| Business, Life, and Computer Skills | Digital Opportunity Trust (DOT) |
+| First Term System Training | River Functional Team |
+| Yellow Page Training | Breakthrough Trading |
+| Ministry of Revenue Competition | Ministry of Revenue |
 
-<img src="https://img.shields.io/badge/HP_LIFE-Critical_Thinking_in_the_AI_Era-1A4350?style=for-the-badge" alt="Critical Thinking in the AI Era"/>
-
-<img src="https://img.shields.io/badge/HP_LIFE-Generative_AI-FF8883?style=for-the-badge" alt="Generative AI"/>
-
-<img src="https://img.shields.io/badge/HP_LIFE-Fundamentals_of_AI-9DBEB7?style=for-the-badge" alt="Fundamentals of AI"/>
-
-<img src="https://img.shields.io/badge/Udacity-Programming_Fundamentals-FFC2B2?style=for-the-badge" alt="Programming Fundamentals"/>
-
-<img src="https://img.shields.io/badge/Udara-Udara_Project-1A4350?style=for-the-badge" alt="Udara Project"/>
-
-### Business & Professional Development
-
-<img src="https://img.shields.io/badge/Simplilearn-Digital_Marketing_Strategy-FF8883?style=for-the-badge" alt="Digital Marketing Strategy"/>
-
-<img src="https://img.shields.io/badge/Digital_Opportunity_Trust-Business%2C_Life_%26_Computer_Skills-9DBEB7?style=for-the-badge" alt="DOT"/>
-
-<img src="https://img.shields.io/badge/Breakthrough-Yellow_Page_Training-FFC2B2?style=for-the-badge" alt="Yellow Page Training"/>
-
-### Additional Credentials & Recognition
-
-<img src="https://img.shields.io/badge/River_Functional_Team-First_Term_System_Training-1A4350?style=for-the-badge" alt="First Term System Training"/>
-
-<img src="https://img.shields.io/badge/Ministry_of_Revenue-Competition-FF8883?style=for-the-badge" alt="Ministry of Revenue Competition"/>
-
-</div>
 
 ---
 
